@@ -4,7 +4,7 @@
  * ============================================
  * All blog posts are defined here.
  * Each post includes: title, date, and summary text.
- * Optional fields: image, imageAlt.
+ * Optional fields: image, imageAlt., tags
  */
 
 export interface Post {
